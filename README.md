@@ -37,6 +37,16 @@ Pay reviews run on fragile spreadsheets where nobody can see why one person got 
 
 **Screens in the Demo:** Compensation Review · Long-Term Incentive Plan · Inputs · How Each Formula Works · About This Demo
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Composite Score** | Score built from appraisal and monthly KPIs, adjusted by department calibration factors and placed in rank bands. |
+| **Performance Increase** | Performance factor = merit % of the band × pay-level factor × proration, then rounded to model pay. |
+| **Approved Increase by Component** | The approved increase split into performance, across-the-board and other changes, by department and team. |
+| **Compa-Ratio and Internal Parity** | Compa-ratio = pay ÷ peer median, with parity by population, grade and career path and an outlier check. |
+| **Market Position per Grade** | Where each grade's pay sits against the market, with a market-gap scenario. |
+
 ## How It Works
 
 ```text
